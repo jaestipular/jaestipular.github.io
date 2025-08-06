@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Education | Jenny's Portfolio</title>
+
+  <!-- Google Fonts for a cute + classy aesthetic -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Quicksand', sans-serif;
+      background: url('tech05.JPG') no-repeat center center/cover;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(245, 235, 220, 0.85); /* beige overlay */
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 60px 30px;
+      color: #4b2e2e;
+      text-shadow: 1px 1px 2px #fff;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8em;
+      text-align: center;
+      margin-bottom: 50px;
+      border: 2px solid #4b2e2e;
+      padding: 12px 30px;
+      border-radius: 15px;
+      background-color: rgba(255, 255, 255, 0.5);
+      display: inline-block;
+    }
+
+    .edu-entry {
+      background-color: rgba(255, 255, 255, 0.3);
+      padding: 25px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      border-left: 5px solid #4b2e2e;
+    }
+
+    .edu-entry h2 {
+      font-size: 1.4em;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    .edu-entry h3 {
+      font-size: 1.1em;
+      font-weight: normal;
+      margin-bottom: 5px;
+    }
+
+    .edu-entry p {
+      font-size: 1em;
+      margin: 5px 0;
+    }
+
+    a {
+      display: block;
+      text-align: center;
+      margin-top: 40px;
+      color: #4b2e2e;
+      text-decoration: none;
+      font-weight: bold;
+      border: 2px solid #4b2e2e;
+      padding: 10px 20px;
+      width: fit-content;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 30px;
+      background-color: rgba(255, 255, 255, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    a:hover {
+      background-color: rgba(255, 255, 255, 0.6);
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2em;
+        padding: 10px 20px;
+      }
+
+      .edu-entry {
+        padding: 20px;
+      }
+
+      .edu-entry h2 {
+        font-size: 1.2em;
+      }
+
+      .edu-entry h3 {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>My Education</h1>
+
+    <div class="edu-entry">
+      <h2>Bachelor of Science in Criminology</h2>
+      <h3>University of the Cordilleras</h3>
+      <p>2022 - Present</p>
+    </div>
+
+    <div class="edu-entry">
+      <h2>High School Diploma</h2>
+      <h3>Naguilian National High School</h3>
+      <p>2016 - 2022</p>
+      <p>Graduated with honors & Athlete of the Year</p>
+    </div>
+
+    <a href="index.html">← Back to Main</a>
+  </div>
+
+</body>
+</html>

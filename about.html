@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Me | Jenny's Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Quicksand', sans-serif;
+      background: url('tech03.JPG') no-repeat center center/cover;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(245, 235, 220, 0.85); /* beige overlay */
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 60px 30px;
+      color: #4b2e2e;
+      text-shadow: 1px 1px 2px #fff;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8em;
+      text-align: center;
+      margin-bottom: 30px;
+      border: 2px solid #4b2e2e;
+      display: inline-block;
+      padding: 10px 25px;
+      border-radius: 12px;
+      background-color: rgba(255, 255, 255, 0.5);
+    }
+
+    .image-box {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .image-box img {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #4b2e2e;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    p {
+      font-size: 1.15em;
+      line-height: 1.8;
+      margin-bottom: 25px;
+      background-color: rgba(255, 255, 255, 0.3);
+      padding: 20px;
+      border-radius: 12px;
+    }
+
+    a {
+      display: block;
+      text-align: center;
+      margin-top: 40px;
+      color: #4b2e2e;
+      text-decoration: none;
+      font-weight: bold;
+      border: 2px solid #4b2e2e;
+      padding: 10px 20px;
+      width: fit-content;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 30px;
+      background-color: rgba(255, 255, 255, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    a:hover {
+      background-color: rgba(255, 255, 255, 0.6);
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2em;
+      }
+
+      p {
+        font-size: 1em;
+      }
+
+      .image-box img {
+        width: 160px;
+        height: 160px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>My Story</h1>
+
+    <div class="image-box">
+      <img src="tech04.JPG" alt="Jenny's Photo">
+    </div>
+
+    <p>
+      I was born with a curious mind and a strong sense of responsibility. Growing up, I wasn’t the type to sit still—I was always moving, asking questions, and finding ways to help out. One of my earliest memories is helping my mother sell balut in the neighborhood. I didn’t just carry baskets—I learned how to talk to people, how to handle money, and how to show respect through small acts of service. That experience taught me the value of hard work and humility, and it’s something I carry with me to this day.
+    </p>
+
+    <p>
+      From Grade 7 to Grade 10, I found my rhythm as an athlete. Whether it was sprinting across the field or training with my team, sports gave me discipline, confidence, and a sense of belonging. I learned how to push through challenges, how to lead, and how to lose with grace. Being an athlete shaped my mindset—it taught me that effort matters, and that growth comes from consistency.
+    </p>
+
+    <p>
+      Now, as a criminology student, I’m channeling that same energy into understanding justice, forensic science, and the systems that shape our society. I’m fascinated by how evidence tells a story, how discipline and empathy can coexist in law enforcement, and how small details can make a big difference in solving a case.
+    </p>
+
+    <p>
+      From selling balut to studying crime scenes, my journey has always been about showing up, staying curious, and doing the work with heart.
+    </p>
+
+    <a href="index.html">← Back to Main</a>
+  </div>
+
+</body>
+</html>
